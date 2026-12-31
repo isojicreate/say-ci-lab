@@ -1,0 +1,14 @@
+name: Hello CI
+
+on: push
+
+jobs:
+ hello:
+  run-on: ubuntu-latest
+	steps:
+	 - run: echo "Hello GitHub Actions"
+	 - run: uname -a
+	 - run: whoami
+	 - run: pwd
+	 - run: ls -la
+	 
