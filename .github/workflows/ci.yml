@@ -4,7 +4,7 @@ on: push
 
 jobs:
  hello:
-  run-on: ubuntu-latest
+  runs-on: ubuntu-latest
 	steps:
 	 - run: echo "Hello GitHub Actions"
 	 - run: uname -a
