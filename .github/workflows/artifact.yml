@@ -14,4 +14,14 @@ jobs:
           name: my-release
           path: release.txt
           retention-days: 1
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v5
+        with:
+          name: my-release
+      - run: cat release.txt
+      - run: echo "Deployment simulation completed!"
+
 
