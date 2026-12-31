@@ -12,4 +12,7 @@ jobs:
    - run: whoami
    - run: pwd
    - run: ls -la
+   - run: test -f .github/workflows/ci.yml
+   - run: test -f missing.txt
+   - run: echo "All tests passed!"
    
