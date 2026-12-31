@@ -1,0 +1,17 @@
+name: Artifact CI
+
+on: push
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - run: echo "$GITHUB_SHA" > release.txt
+      - run: test -s release.txt
+      - uses: actions/upload-artifact@v7
+        with:
+          name: my-release
+          path: release.txt
+          retention-days: 1
+
