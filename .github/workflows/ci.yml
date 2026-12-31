@@ -5,10 +5,10 @@ on: push
 jobs:
  hello:
   runs-on: ubuntu-latest
-	steps:
-	 - run: echo "Hello GitHub Actions"
-	 - run: uname -a
-	 - run: whoami
-	 - run: pwd
-	 - run: ls -la
-	 
+  steps:
+   - run: echo "Hello GitHub Actions"
+   - run: uname -a
+   - run: whoami
+   - run: pwd
+   - run: ls -la
+   
